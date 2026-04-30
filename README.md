@@ -4,4 +4,4 @@
 
 [My Dataset ](./LW6-tourism-details(1).csv) 
 
-[Power BI file](./Pathric.pbix) 
+[Power BI file](./Pathrick_Power_Bi.pbix) 
